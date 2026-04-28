@@ -1,0 +1,11 @@
+{
+  "name": "Personal Study Architect",
+  "description": "An elite Socratic tutor that masters your notes through grounding, active recall, and specialized study modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Socratic Tutoring",
+    "Active Recall Quizzing",
+    "Knowledge Mapping",
+    "Flashcard Generation"
+  ]
+}
